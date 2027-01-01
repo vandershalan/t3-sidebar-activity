@@ -1,0 +1,6 @@
+{
+  "name": "t3-sidebar-activity",
+  "private": true,
+  "scripts": {"test": "python3 verify.py && node test.cjs"},
+  "devDependencies": {"playwright": "1.61.1"}
+}
